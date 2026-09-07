@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/static/css/main.8dd7968f.css",
+    "main.js": "/static/js/main.08c7f208.js",
+    "static/js/453.8d7bc9b7.chunk.js": "/static/js/453.8d7bc9b7.chunk.js",
+    "static/media/hero-phones.png": "/static/media/hero-phones.f1b1474e7b53128dbcf7.png",
+    "static/media/feature1-card.png": "/static/media/feature1-card.31612510dce38c5e73c0.png",
+    "static/media/feature3-card.png": "/static/media/feature3-card.55e42971292ec79cebb7.png",
+    "static/media/hero-bg-new.png": "/static/media/hero-bg-new.1d04096610c72619bbe5.png",
+    "static/media/feature2-card.png": "/static/media/feature2-card.355db9d46f35bb001fb8.png",
+    "static/media/cta-phone.png": "/static/media/cta-phone.68551f777038a6547e42.png",
+    "static/media/badge-googleplay.svg": "/static/media/badge-googleplay.490924ca712566090a21d52bd6ca570f.svg",
+    "static/media/badge-appstore.svg": "/static/media/badge-appstore.edb775c3be103b3387eb80a4f1348026.svg",
+    "index.html": "/index.html",
+    "main.8dd7968f.css.map": "/static/css/main.8dd7968f.css.map",
+    "main.08c7f208.js.map": "/static/js/main.08c7f208.js.map",
+    "453.8d7bc9b7.chunk.js.map": "/static/js/453.8d7bc9b7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8dd7968f.css",
+    "static/js/main.08c7f208.js"
+  ]
+}
