@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.8dd7968f.css",
-    "main.js": "/static/js/main.08c7f208.js",
+    "main.js": "/static/js/main.415c232a.js",
     "static/js/453.8d7bc9b7.chunk.js": "/static/js/453.8d7bc9b7.chunk.js",
     "static/media/hero-phones.png": "/static/media/hero-phones.f1b1474e7b53128dbcf7.png",
     "static/media/feature1-card.png": "/static/media/feature1-card.31612510dce38c5e73c0.png",
@@ -13,11 +13,11 @@
     "static/media/badge-appstore.svg": "/static/media/badge-appstore.edb775c3be103b3387eb80a4f1348026.svg",
     "index.html": "/index.html",
     "main.8dd7968f.css.map": "/static/css/main.8dd7968f.css.map",
-    "main.08c7f208.js.map": "/static/js/main.08c7f208.js.map",
+    "main.415c232a.js.map": "/static/js/main.415c232a.js.map",
     "453.8d7bc9b7.chunk.js.map": "/static/js/453.8d7bc9b7.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.8dd7968f.css",
-    "static/js/main.08c7f208.js"
+    "static/js/main.415c232a.js"
   ]
 }
